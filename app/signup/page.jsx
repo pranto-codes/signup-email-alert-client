@@ -26,7 +26,7 @@ export default function SignupPage() {
 
     // TODO: Add your account creation and email functionality here.
     fetch(
-      `http://localhost:5000/api/send-email?email=${formData.email}&name=${formData.name}`,
+      `https://signup-email-alert-server.vercel.app/api/send-email?email=${formData.email}&name=${formData.name}`,
       {
         method: "POST",
       },
